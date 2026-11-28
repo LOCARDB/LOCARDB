@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T19:59:34.227Z",
+  "updatedAt": "2026-11-28T20:02:39.500Z",
   "packs": [
     {
       "id": "CUSA16746",
@@ -78,7 +78,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 4135,
+      "downloads": 4137,
       "addedAt": "2026-10-21T18:34:26.000Z"
     },
     {
@@ -419,7 +419,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 321,
+      "downloads": 324,
       "addedAt": "2026-10-23T22:40:10.000Z"
     },
     {
@@ -1052,7 +1052,7 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 2292,
+      "downloads": 2294,
       "addedAt": "2026-10-27T23:42:00.000Z"
     },
     {
@@ -3024,6 +3024,6 @@
       "addedAt": "2026-11-25T12:00:00.000Z"
     }
   ],
-  "minAppVersion": "1.04",
-  "sig": "d69451edcd37b99b44223d31dc58915ff91d6bf701c23c6a96c39c683224d58c8ad911c4c6b18f57a00e7dfef391c157d8934189c4fc6f3c37523bccd4c3160c"
+  "minAppVersion": "1.06",
+  "sig": "4f22068f680b0420220d2499697f8feddded160e64a7b18d90e8e0dee662d2484846790cafd5cde0d3804bdd8e1e9b457bf884d759c2d64e6287a385ed8e7805"
 }

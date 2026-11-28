@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T19:59:34.227Z",
+  "updatedAt": "2026-11-28T20:02:39.500Z",
   "packs": [],
-  "minAppVersion": "1.04",
-  "sig": "3027569a872bf104af498e3b54fde69dc8f156a704f7e7879c3444af18cbde64084b0b593ab16236b276769c1fad3acdca608aa5b7cd949dd4140da06a999908"
+  "minAppVersion": "1.06",
+  "sig": "7bdd6ab753b09b419563a2314cb7cbda4795c921dde4523fbfe0a7777beb712e0e30574e3bc048864a1b6f767aac4498934f1d2b16a63d3b6c21e51c130b3903"
 }
