@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T20:02:39.500Z",
+  "updatedAt": "2026-11-28T20:40:55.392Z",
   "packs": [
     {
       "id": "CUSA16746",
@@ -39,7 +39,7 @@
         "puzzle"
       ],
       "parts": [],
-      "downloads": 2547,
+      "downloads": 2551,
       "addedAt": "2026-10-22T10:46:47.000Z"
     },
     {
@@ -116,7 +116,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 2039,
+      "downloads": 2041,
       "addedAt": "2026-10-21T18:45:08.000Z"
     },
     {
@@ -155,7 +155,7 @@
         "story"
       ],
       "parts": [],
-      "downloads": 1103,
+      "downloads": 1105,
       "addedAt": "2026-10-21T18:55:21.000Z"
     },
     {
@@ -264,7 +264,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 756,
+      "downloads": 758,
       "addedAt": "2026-10-22T20:34:45.000Z"
     },
     {
@@ -305,7 +305,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 1401,
+      "downloads": 1403,
       "addedAt": "2026-10-22T21:29:37.000Z"
     },
     {
@@ -344,7 +344,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 171,
+      "downloads": 173,
       "addedAt": "2026-10-23T22:26:06.000Z"
     },
     {
@@ -419,7 +419,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 324,
+      "downloads": 327,
       "addedAt": "2026-10-23T22:40:10.000Z"
     },
     {
@@ -461,7 +461,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 785,
+      "downloads": 787,
       "addedAt": "2026-10-24T00:01:09.000Z"
     },
     {
@@ -649,7 +649,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 526,
+      "downloads": 528,
       "addedAt": "2026-10-24T18:57:45.000Z"
     },
     {
@@ -739,7 +739,7 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 773,
+      "downloads": 775,
       "addedAt": "2026-10-24T20:27:08.000Z"
     },
     {
@@ -857,7 +857,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 713,
+      "downloads": 717,
       "addedAt": "2026-10-25T16:33:50.000Z"
     },
     {
@@ -982,7 +982,7 @@
         "story"
       ],
       "parts": [],
-      "downloads": 2398,
+      "downloads": 2400,
       "addedAt": "2026-10-27T11:00:23.000Z"
     },
     {
@@ -1052,7 +1052,7 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 2294,
+      "downloads": 2296,
       "addedAt": "2026-10-27T23:42:00.000Z"
     },
     {
@@ -1123,7 +1123,7 @@
         "puzzle"
       ],
       "parts": [],
-      "downloads": 1391,
+      "downloads": 1393,
       "addedAt": "2026-10-28T17:58:55.000Z"
     },
     {
@@ -1199,7 +1199,7 @@
         "fighting"
       ],
       "parts": [],
-      "downloads": 812,
+      "downloads": 815,
       "addedAt": "2026-11-04T12:00:00.000Z"
     },
     {
@@ -1292,7 +1292,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 3253,
+      "downloads": 3255,
       "downloadsBase": 952,
       "addedAt": "2026-11-12T12:00:00.000Z"
     },
@@ -1462,7 +1462,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 441,
+      "downloads": 443,
       "addedAt": "2026-11-06T12:00:00.000Z"
     },
     {
@@ -1559,7 +1559,7 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 685,
+      "downloads": 687,
       "addedAt": "2026-11-06T12:00:00.000Z"
     },
     {
@@ -1666,7 +1666,7 @@
           "size": 99319961
         }
       ],
-      "downloads": 2902,
+      "downloads": 2904,
       "addedAt": "2026-11-06T12:00:00.000Z"
     },
     {
@@ -1743,7 +1743,7 @@
         "horror"
       ],
       "parts": [],
-      "downloads": 3812,
+      "downloads": 3814,
       "addedAt": "2026-11-09T12:00:00.000Z"
     },
     {
@@ -2371,7 +2371,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 944,
+      "downloads": 946,
       "addedAt": "2026-11-16T12:00:00.000Z"
     },
     {
@@ -2399,7 +2399,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 580,
+      "downloads": 582,
       "addedAt": "2026-11-16T12:00:00.000Z"
     },
     {
@@ -2523,7 +2523,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 813,
+      "downloads": 815,
       "addedAt": "2026-11-19T12:00:00.000Z"
     },
     {
@@ -2786,7 +2786,7 @@
         "horror"
       ],
       "parts": [],
-      "downloads": 894,
+      "downloads": 896,
       "addedAt": "2026-11-21T12:00:00.000Z"
     },
     {
@@ -2900,7 +2900,7 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 104,
+      "downloads": 106,
       "addedAt": "2026-11-24T12:00:00.000Z"
     },
     {
@@ -2960,7 +2960,7 @@
         "racing"
       ],
       "parts": [],
-      "downloads": 1382,
+      "downloads": 1386,
       "addedAt": "2026-11-25T12:00:00.000Z"
     },
     {
@@ -3020,10 +3020,91 @@
         "racing"
       ],
       "parts": [],
-      "downloads": 977,
+      "downloads": 991,
       "addedAt": "2026-11-25T12:00:00.000Z"
+    },
+    {
+      "id": "CUSA01154",
+      "titleId": "CUSA01154",
+      "name": "Metal Gear Solid V The Phantom Pain",
+      "team": "VHussain وYazed0071 وAhmedUF0",
+      "version": "1.0",
+      "supportedUpdate": "1.16",
+      "format": "OT",
+      "size": 15736444,
+      "sha256": "17ea3cc2c9dd43df3d928a1d4b59d3a5d7e48f6520a7bf331a6adafbb5dd2981",
+      "url": "https://github.com/LOCARDB/LOCARDB/releases/download/packs/CUSA01154_T1.0_G1.16_HUMAN_VHussainYazed0071AhmedUF.zip",
+      "api": "https://api.github.com/repos/LOCARDB/LOCARDB/releases/assets/805937022",
+      "icon": "media/icons/mx0v6182-rygo.jpg",
+      "screenshots": [
+        "media/shots/mx0v6afq-z016.jpg",
+        "media/shots/mx0v6afu-5y3l.jpg",
+        "media/shots/mx0v6afy-w52j.jpg",
+        "media/shots/mx0v6ag5-rzku.jpg",
+        "media/shots/mx0v6ag8-k8l2.jpg",
+        "media/shots/mx0v6agc-yihf.jpg",
+        "media/shots/mx0v6agf-1zni.jpg",
+        "media/shots/mx0v6agm-lznt.jpg",
+        "media/shots/mx0v6ags-n229.jpg",
+        "media/shots/mx0v6agx-6b6g.jpg",
+        "media/shots/mx0v6ah3-g5x4.jpg",
+        "media/shots/mx0v6ah8-a3i5.jpg",
+        "media/shots/mx0v6ahc-eajj.jpg",
+        "media/shots/mx0v6ahk-cxxj.jpg",
+        "media/shots/mx0v6ahp-l1jw.jpg",
+        "media/shots/mx0v6ahu-fyay.jpg",
+        "media/shots/mx0v6ai1-p4c6.jpg",
+        "media/shots/mx0v6ai6-szyc.jpg",
+        "media/shots/mx0v6aic-8udc.jpg",
+        "media/shots/mx0v6aih-henq.jpg",
+        "media/shots/mx0v6aim-0cao.jpg",
+        "media/shots/mx0v6ais-wg6o.jpg",
+        "media/shots/mx0v6aiw-tdwt.jpg",
+        "media/shots/mx0v6aiz-pekz.jpg",
+        "media/shots/mx0v6aj3-dryt.jpg"
+      ],
+      "iconSha256": "ad4c7c8cf3dddb472644bbbb538fc678db1e2142fb0e3b51a77885d3de0a260e",
+      "screenshotsSha256": [
+        "3c08228dc385e1f4a9b4901cffda96ca0a7c1bf55d55b9074865b0adb308ac41",
+        "2f2e2fd1342bfcfc1f667bc25569dece55d67de5672136f7aa8e1c1b60e0ae57",
+        "90bf0d9cbd6c153f696b116db04ed8f1d26ace327043fa986bdbb03763ed1fb6",
+        "68d0bed08f022865e6b6a586124e7a1a7ff918af89586cbc4b5089deaac2ad6d",
+        "d463e02acda72ae5fb95ce5b2dc35323a9409834477dd18b2de5b7152ca3fd1e",
+        "02e29edc48666797afbf72b3cfa80c28e159d341e6356be1a8d5f1d56daa5b61",
+        "877570ead0fc2675725f247c02e542b0384738c3458790b7b501846fce028565",
+        "0428a43d5d37959fe4d712cc9ff45ab3d51fae370da749afb31eea6d680b2979",
+        "d715cfb3e1f9198877b3dbc5766a7daed29e6b5eccd9e4370c56fbae47c53999",
+        "c8104c5572565105a1f5d5be028a78961f6efd0a8e9a8f9d34739775530889bb",
+        "7d6e11972174320cadb68912d085fd2c6952963274e506e1aee25587a1ef819c",
+        "c925607e776b0285adfde2ef917ef23d06be2c697ad85da027cccad7e598b9ef",
+        "d92d942a66b777ee622bb6b4d35b08477fee51246196d051e737f0376a9a8a76",
+        "0b527c4f1e48a18609568552bc76ca650dd9cfd52e7b335a1c395f8925013de0",
+        "3c5711f5934cf7ff68365a97889b74cda3ca70da69a75f01a193bf5042ef1dbb",
+        "9c25af46a714c35486ab3af6c1ed406a7a739af2c62078bd90f582c36a008524",
+        "1b633c6fc42164431e7cdc7bdd3cb1da29302fe80363c32ae2f8bd1db287c24e",
+        "ee62fc3b28f4bdac9af425fbe0adb6054d97da4c0b9efa5e4fdd3b2e91f16b66",
+        "93e9e385ad7f76a47bd27d53102c49050c037d21fd30217fe150d8ebf0d18ac4",
+        "7d8c25efcad7bbbcc3a75dad19bbe479ce03ed28b6e76b6f3178b3f7854a1d90",
+        "ea2317a9e928055aeeca76a1ef8af5f0ceec0ea28f07eee114f5fdbbf639400a",
+        "e07647b5ca74a5d894ab45e73572b7886ec09631cd313b7359fae8b61aafa516",
+        "55f2b809ee29137472c5faa067f36d415fab98b4b8f82369796d8199620c4c47",
+        "42e7223ff418ae37a7a88e359e32bf75a970557dd1d69d16f0550bb3cb31bcde",
+        "06236ecb58e1a0dfbb8afccfc0b88654d56731617f107be59fd8086772f86df3"
+      ],
+      "description": "فريق التعريب:\nVHussain\nYazed0071\nAhmedUF0\n\nنقل التعريب إلى PS4:\nسجاد رحيم\n\nالتعريب مستقل عن اللغة الإنجليزية، وتختار العربية من نافذة اللغة أول مرة تشغّل اللعبة، أو من إعدادات اللعبة.\n\nتتطلب اللعبة تحديث 1.06 من تطبيق المكتبة لكي يعمل التعريب.",
+      "readme": "",
+      "origin": "community",
+      "translationType": "human",
+      "genres": [
+        "open-world",
+        "action",
+        "stealth"
+      ],
+      "parts": [],
+      "downloads": 0,
+      "addedAt": "2026-11-29T12:00:00.000Z"
     }
   ],
   "minAppVersion": "1.06",
-  "sig": "4f22068f680b0420220d2499697f8feddded160e64a7b18d90e8e0dee662d2484846790cafd5cde0d3804bdd8e1e9b457bf884d759c2d64e6287a385ed8e7805"
+  "sig": "facd418c23ac5da9d3b7eaeceece2c59b8a04292933fddf61307b158a17cecf2707ee58e31698928204df5ef372aafd54ee2effde0db98ec529dabda2147b802"
 }
