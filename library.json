@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T20:40:55.392Z",
+  "updatedAt": "2026-11-29T20:06:39.815Z",
   "packs": [
     {
       "id": "CUSA16746",
@@ -39,7 +39,7 @@
         "puzzle"
       ],
       "parts": [],
-      "downloads": 2551,
+      "downloads": 2610,
       "addedAt": "2026-10-22T10:46:47.000Z"
     },
     {
@@ -78,7 +78,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 4137,
+      "downloads": 4214,
       "addedAt": "2026-10-21T18:34:26.000Z"
     },
     {
@@ -116,7 +116,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 2041,
+      "downloads": 2079,
       "addedAt": "2026-10-21T18:45:08.000Z"
     },
     {
@@ -155,7 +155,7 @@
         "story"
       ],
       "parts": [],
-      "downloads": 1105,
+      "downloads": 1130,
       "addedAt": "2026-10-21T18:55:21.000Z"
     },
     {
@@ -194,7 +194,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 1082,
+      "downloads": 1102,
       "addedAt": "2026-10-21T19:03:32.000Z"
     },
     {
@@ -264,7 +264,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 758,
+      "downloads": 778,
       "addedAt": "2026-10-22T20:34:45.000Z"
     },
     {
@@ -305,7 +305,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 1403,
+      "downloads": 1436,
       "addedAt": "2026-10-22T21:29:37.000Z"
     },
     {
@@ -344,7 +344,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 173,
+      "downloads": 183,
       "addedAt": "2026-10-23T22:26:06.000Z"
     },
     {
@@ -389,7 +389,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 190,
+      "downloads": 196,
       "addedAt": "2026-10-23T22:33:07.000Z"
     },
     {
@@ -419,7 +419,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 327,
+      "downloads": 335,
       "addedAt": "2026-10-23T22:40:10.000Z"
     },
     {
@@ -461,7 +461,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 787,
+      "downloads": 797,
       "addedAt": "2026-10-24T00:01:09.000Z"
     },
     {
@@ -502,7 +502,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 462,
+      "downloads": 473,
       "addedAt": "2026-10-24T00:07:18.000Z"
     },
     {
@@ -541,7 +541,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 1101,
+      "downloads": 1121,
       "addedAt": "2026-10-24T15:21:50.000Z"
     },
     {
@@ -649,7 +649,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 528,
+      "downloads": 533,
       "addedAt": "2026-10-24T18:57:45.000Z"
     },
     {
@@ -698,7 +698,7 @@
         "story"
       ],
       "parts": [],
-      "downloads": 123,
+      "downloads": 127,
       "downloadsBase": 23,
       "addedAt": "2026-10-24T20:19:33.000Z"
     },
@@ -739,7 +739,7 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 775,
+      "downloads": 793,
       "addedAt": "2026-10-24T20:27:08.000Z"
     },
     {
@@ -775,7 +775,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 258,
+      "downloads": 262,
       "addedAt": "2026-10-25T16:19:51.000Z"
     },
     {
@@ -815,7 +815,7 @@
         "story"
       ],
       "parts": [],
-      "downloads": 133,
+      "downloads": 137,
       "addedAt": "2026-10-25T16:18:39.000Z"
     },
     {
@@ -857,7 +857,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 717,
+      "downloads": 733,
       "addedAt": "2026-10-25T16:33:50.000Z"
     },
     {
@@ -895,7 +895,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 825,
+      "downloads": 840,
       "addedAt": "2026-10-25T23:47:11.000Z"
     },
     {
@@ -938,7 +938,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 1763,
+      "downloads": 1804,
       "addedAt": "2026-10-26T15:26:09.000Z"
     },
     {
@@ -982,7 +982,7 @@
         "story"
       ],
       "parts": [],
-      "downloads": 2400,
+      "downloads": 2442,
       "addedAt": "2026-10-27T11:00:23.000Z"
     },
     {
@@ -1052,7 +1052,7 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 2296,
+      "downloads": 2336,
       "addedAt": "2026-10-27T23:42:00.000Z"
     },
     {
@@ -1123,7 +1123,7 @@
         "puzzle"
       ],
       "parts": [],
-      "downloads": 1393,
+      "downloads": 1425,
       "addedAt": "2026-10-28T17:58:55.000Z"
     },
     {
@@ -1167,7 +1167,7 @@
         "racing"
       ],
       "parts": [],
-      "downloads": 1033,
+      "downloads": 1051,
       "addedAt": "2026-11-04T12:00:00.000Z"
     },
     {
@@ -1199,7 +1199,7 @@
         "fighting"
       ],
       "parts": [],
-      "downloads": 815,
+      "downloads": 848,
       "addedAt": "2026-11-04T12:00:00.000Z"
     },
     {
@@ -1232,7 +1232,7 @@
         "story"
       ],
       "parts": [],
-      "downloads": 565,
+      "downloads": 585,
       "addedAt": "2026-11-04T12:00:00.000Z"
     },
     {
@@ -1292,7 +1292,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 3255,
+      "downloads": 3327,
       "downloadsBase": 952,
       "addedAt": "2026-11-12T12:00:00.000Z"
     },
@@ -1349,7 +1349,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 553,
+      "downloads": 575,
       "downloadsBase": 143,
       "addedAt": "2026-11-12T12:00:00.000Z"
     },
@@ -1400,7 +1400,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 1297,
+      "downloads": 1315,
       "downloadsBase": 506,
       "addedAt": "2026-11-12T12:00:00.000Z"
     },
@@ -1462,7 +1462,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 443,
+      "downloads": 451,
       "addedAt": "2026-11-06T12:00:00.000Z"
     },
     {
@@ -1503,7 +1503,7 @@
         "rpg"
       ],
       "parts": [],
-      "downloads": 226,
+      "downloads": 232,
       "addedAt": "2026-11-06T12:00:00.000Z"
     },
     {
@@ -1559,7 +1559,7 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 687,
+      "downloads": 697,
       "addedAt": "2026-11-06T12:00:00.000Z"
     },
     {
@@ -1605,7 +1605,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 145,
+      "downloads": 149,
       "addedAt": "2026-11-06T12:00:00.000Z"
     },
     {
@@ -1666,7 +1666,7 @@
           "size": 99319961
         }
       ],
-      "downloads": 2904,
+      "downloads": 2974,
       "addedAt": "2026-11-06T12:00:00.000Z"
     },
     {
@@ -1710,7 +1710,7 @@
         "rpg"
       ],
       "parts": [],
-      "downloads": 234,
+      "downloads": 250,
       "addedAt": "2026-11-08T12:00:00.000Z"
     },
     {
@@ -1743,7 +1743,7 @@
         "horror"
       ],
       "parts": [],
-      "downloads": 3814,
+      "downloads": 3877,
       "addedAt": "2026-11-09T12:00:00.000Z"
     },
     {
@@ -1790,7 +1790,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 463,
+      "downloads": 475,
       "addedAt": "2026-11-09T12:00:00.000Z"
     },
     {
@@ -1878,7 +1878,7 @@
         }
       ],
       "partsFormat": "zip",
-      "downloads": 120,
+      "downloads": 124,
       "downloadsBase": 54,
       "addedAt": "2026-11-17T12:00:00.000Z"
     },
@@ -1939,7 +1939,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 1457,
+      "downloads": 1509,
       "addedAt": "2026-11-11T12:00:00.000Z"
     },
     {
@@ -1999,7 +1999,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 464,
+      "downloads": 480,
       "addedAt": "2026-11-11T12:00:00.000Z"
     },
     {
@@ -2067,7 +2067,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 327,
+      "downloads": 339,
       "addedAt": "2026-11-12T12:00:00.000Z"
     },
     {
@@ -2151,7 +2151,7 @@
         "rpg"
       ],
       "parts": [],
-      "downloads": 190,
+      "downloads": 193,
       "addedAt": "2026-11-12T12:00:00.000Z"
     },
     {
@@ -2189,7 +2189,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 135,
+      "downloads": 143,
       "addedAt": "2026-11-14T12:00:00.000Z"
     },
     {
@@ -2227,7 +2227,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 151,
+      "downloads": 182,
       "addedAt": "2026-11-14T12:00:00.000Z"
     },
     {
@@ -2265,7 +2265,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 324,
+      "downloads": 336,
       "addedAt": "2026-11-15T12:00:00.000Z"
     },
     {
@@ -2326,7 +2326,7 @@
         "rpg"
       ],
       "parts": [],
-      "downloads": 297,
+      "downloads": 301,
       "addedAt": "2026-11-15T12:00:00.000Z"
     },
     {
@@ -2371,7 +2371,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 946,
+      "downloads": 992,
       "addedAt": "2026-11-16T12:00:00.000Z"
     },
     {
@@ -2399,7 +2399,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 582,
+      "downloads": 600,
       "addedAt": "2026-11-16T12:00:00.000Z"
     },
     {
@@ -2461,7 +2461,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 609,
+      "downloads": 653,
       "addedAt": "2026-11-19T12:00:00.000Z"
     },
     {
@@ -2523,7 +2523,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 815,
+      "downloads": 866,
       "addedAt": "2026-11-19T12:00:00.000Z"
     },
     {
@@ -2600,7 +2600,7 @@
           "size": 425347543
         }
       ],
-      "downloads": 59,
+      "downloads": 61,
       "addedAt": "2026-11-20T12:00:00.000Z"
     },
     {
@@ -2657,7 +2657,7 @@
         "rpg"
       ],
       "parts": [],
-      "downloads": 108,
+      "downloads": 118,
       "addedAt": "2026-11-20T12:00:00.000Z"
     },
     {
@@ -2718,7 +2718,7 @@
         "rpg"
       ],
       "parts": [],
-      "downloads": 70,
+      "downloads": 78,
       "addedAt": "2026-11-20T12:00:00.000Z"
     },
     {
@@ -2786,7 +2786,7 @@
         "horror"
       ],
       "parts": [],
-      "downloads": 896,
+      "downloads": 955,
       "addedAt": "2026-11-21T12:00:00.000Z"
     },
     {
@@ -2848,7 +2848,7 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 227,
+      "downloads": 237,
       "addedAt": "2026-11-22T12:00:00.000Z"
     },
     {
@@ -2900,7 +2900,7 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 106,
+      "downloads": 128,
       "addedAt": "2026-11-24T12:00:00.000Z"
     },
     {
@@ -2960,7 +2960,7 @@
         "racing"
       ],
       "parts": [],
-      "downloads": 1386,
+      "downloads": 1636,
       "addedAt": "2026-11-25T12:00:00.000Z"
     },
     {
@@ -3020,7 +3020,7 @@
         "racing"
       ],
       "parts": [],
-      "downloads": 991,
+      "downloads": 1171,
       "addedAt": "2026-11-25T12:00:00.000Z"
     },
     {
@@ -3101,10 +3101,75 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 0,
+      "downloads": 28,
       "addedAt": "2026-11-29T12:00:00.000Z"
+    },
+    {
+      "id": "CUSA41305",
+      "titleId": "CUSA41305",
+      "name": "METAL GEAR SOLID 3 Snake Eater",
+      "team": "مجد العروبة",
+      "version": "1.0",
+      "supportedUpdate": "2.00",
+      "format": "OT",
+      "size": 27629003,
+      "sha256": "1693f6ee51e991a03d50bc6f8e77783610c66dd3253dc66c0e2e9f25d93958e9",
+      "url": "https://github.com/LOCARDB/LOCARDB/releases/download/packs/CUSA41305_T1.0_G2.00_HUMAN_ef0326.zip",
+      "api": "https://api.github.com/repos/LOCARDB/LOCARDB/releases/assets/809701416",
+      "icon": "media/icons/mx29gaki-w2nw.png",
+      "screenshots": [
+        "media/shots/mx29gkq0-zvkp.jpg",
+        "media/shots/mx29gkqa-omnj.jpg",
+        "media/shots/mx29gkqe-ecum.jpg",
+        "media/shots/mx29gkqj-x3to.jpg",
+        "media/shots/mx29gkqp-yyty.jpg",
+        "media/shots/mx29gkqw-ws48.jpg",
+        "media/shots/mx29gkr1-clcr.jpg",
+        "media/shots/mx29gkr6-g7t5.jpg",
+        "media/shots/mx29gkrd-rbb0.jpg",
+        "media/shots/mx29gkrh-0cq3.jpg",
+        "media/shots/mx29gkrl-ords.jpg",
+        "media/shots/mx29gkrp-wn5h.jpg",
+        "media/shots/mx29gkru-dp1e.jpg",
+        "media/shots/mx29gkry-2qtn.jpg",
+        "media/shots/mx29gks4-v8sp.jpg",
+        "media/shots/mx29gksb-mzd6.jpg",
+        "media/shots/mx29gksg-4mar.jpg",
+        "media/shots/mx29gksl-3gwl.jpg"
+      ],
+      "iconSha256": "f49554ee946bcd9470119ee3b5bd1657b2a736206a7764078cf500d470e86a39",
+      "screenshotsSha256": [
+        "c5595f964d00e7d0fb30afe29c39179324d2564995025a28eb9dbd7932724bbf",
+        "0e47d209e6932d06bcf414915af90ec015649aa802c78f27b0a0ee09c0aaf63a",
+        "1ecd1a919d3331c1d1c80db866c465b82da527cfeb161271d994c42c3c00ee65",
+        "21d7f084b2a7eb54db4a1fb8ce52d69570554a289ddfa4174d3d50f085f3f987",
+        "18f38c2a0f58825ede033090df16be1af756b81f8b896840a24d1ce08263593d",
+        "ca33c64a091d3a3945cbbce50992cf717b7608b677f4a72c27f714acfb8ab917",
+        "ee84963028294e97f8c09b190c27dfe7d10459e849fa5fee65523f1fd3733d3b",
+        "71e892126bdbea9caa2db07b303740c8a9880422271f96172303e542e035cb2a",
+        "6042cf92187c2cecfb15535f68722fecf160445e478866a0a3bd941e6f03c35b",
+        "eac5e01bb5303ba488d5c3430fd0703bfb8e170b20484c86d44b1f2eef399d5a",
+        "62d7cfdae4b30d014581a69777b165525fe4ef927dd012f0169237aeeb24dd49",
+        "0e341f4054b75952d5c60a6c5712a817a364545e941ff9760ab5d4b67b9b3fa6",
+        "1d8d3cfd74132dcaaa35b0285a7482de65d6f0941d7f8d95e26720e763a71d7b",
+        "159efe26be729d533d94de47ff487eec4b314ac88007b20b8d0f3f8c11e0f798",
+        "60d55d7338be860caefaa169c0d8ab7d5e4a3e4793ec11c7c292a5452c654bfc",
+        "2b8b16a92d28abd570fe0e63b1f43e377953b54d7c44a8c50ce5a9a8f4cf0926",
+        "05b999b0b30a2d400e95460ccf85d41b45ce977e6437bc954961a6fd21b660f2",
+        "5ec3c59771f8267a16910a2a10ddfc73886aa275a1c614eb78ebf24dd24e3edd"
+      ],
+      "description": "التعريب من فريق مجد العروبة.\n\nالترجمة\n- مصطفى رحماني (@itsokazaki)\n- عبد العزيز العامري (@SKZEZO)\n- عبد الله الحبيب (@poaro0)\n- ريان العنزي (@alsdmy2)\n- وسام الشمري (@wmgr)\n- عبد العزيز الحربي (@ii_5yu)\n- يزيد العنزي (@Yazed0071)\n- Venom Hussain (@VHussainAR)\n\nالتدقيق\n- محمد المغربي (@MohammedMarocci)\n- يزيد العنزي (@Yazed0071)\n- مصطفى رحماني (@itsokazaki)\n\nالبرمجة\n- Venom Hussain (@VHussainAR)\n- عبد العزيز الحربي (@ii_5yu)\n- محمد حسين (@Siverslayer)\n\nإصلاح المشاكل التقنية\n- عبد العزيز الحربي (@ii_5yu)\n- Venom Hussain (@VHussainAR)\n\nتنسيق ملف التثبيت\n- Venom Hussain (@VHussainAR)\n\nالإشراف على المشروع\n- عبد العزيز الحربي (@ii_5yu)\n\nتصميم شعار اللعبة وكل ما يخصّه\n- محمد المغربي (@MohammedMarocci)\n\nنشر نسخة الحاسوب على Nexus Mods\n- abuali\n\nنقل التعريب إلى PS4\n- سجاد رحيم",
+      "readme": "",
+      "origin": "community",
+      "translationType": "human",
+      "genres": [
+        "stealth"
+      ],
+      "parts": [],
+      "downloads": 0,
+      "addedAt": "2026-11-30T12:00:00.000Z"
     }
   ],
   "minAppVersion": "1.06",
-  "sig": "facd418c23ac5da9d3b7eaeceece2c59b8a04292933fddf61307b158a17cecf2707ee58e31698928204df5ef372aafd54ee2effde0db98ec529dabda2147b802"
+  "sig": "385cf2bc09d7e5116784ab06353cfb84d94ce788ff02e2979d8ef3e56577c52990813ba3c3fca9e3518f9b77d2bf2df66c3a647c9d70981b5a9c8b84428c7600"
 }
