@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T21:59:22.563Z",
+  "updatedAt": "2026-12-04T22:07:16.238Z",
   "packs": [
     {
       "id": "CUSA16746",
@@ -116,7 +116,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 2280,
+      "downloads": 2282,
       "addedAt": "2026-10-21T18:45:08.000Z"
     },
     {
@@ -155,7 +155,7 @@
         "story"
       ],
       "parts": [],
-      "downloads": 1274,
+      "downloads": 1276,
       "addedAt": "2026-10-21T18:55:21.000Z"
     },
     {
@@ -502,7 +502,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 557,
+      "downloads": 562,
       "addedAt": "2026-10-24T00:07:18.000Z"
     },
     {
@@ -541,7 +541,7 @@
         "shooter"
       ],
       "parts": [],
-      "downloads": 1256,
+      "downloads": 1258,
       "addedAt": "2026-10-24T15:21:50.000Z"
     },
     {
@@ -1052,7 +1052,7 @@
         "stealth"
       ],
       "parts": [],
-      "downloads": 2635,
+      "downloads": 2637,
       "addedAt": "2026-10-27T23:42:00.000Z"
     },
     {
@@ -1462,7 +1462,7 @@
         "action"
       ],
       "parts": [],
-      "downloads": 513,
+      "downloads": 519,
       "addedAt": "2026-11-06T12:00:00.000Z"
     },
     {
@@ -1743,7 +1743,7 @@
         "horror"
       ],
       "parts": [],
-      "downloads": 4422,
+      "downloads": 4425,
       "addedAt": "2026-11-09T12:00:00.000Z"
     },
     {
@@ -2371,7 +2371,7 @@
         "adventure"
       ],
       "parts": [],
-      "downloads": 1157,
+      "downloads": 1159,
       "addedAt": "2026-11-16T12:00:00.000Z"
     },
     {
@@ -3020,7 +3020,7 @@
         "racing"
       ],
       "parts": [],
-      "downloads": 1974,
+      "downloads": 1976,
       "addedAt": "2026-11-25T12:00:00.000Z"
     },
     {
@@ -3171,5 +3171,5 @@
     }
   ],
   "minAppVersion": "1.06",
-  "sig": "8cf37f918204161349f8af6cfcbc2b6b2a705c85fe3d59b35b7882d5a425e4688b7913b3dee6652e3c54f111324ed5c160cf824c3361926d3d4e3e65634d0504"
+  "sig": "4ac397620984915cba6309b6dc89106d225c444537fab4ca9598b8bc559d04626c4e9867583bc4c6028108f66844aa6d76e79d804163c8dc807d1b4b371fe30a"
 }
