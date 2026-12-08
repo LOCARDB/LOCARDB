@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T19:46:22.776Z",
+  "updatedAt": "2026-12-08T19:50:55.704Z",
   "packs": [
     {
       "id": "PPSA02343",
@@ -41,7 +41,68 @@
       ],
       "downloads": 0,
       "addedAt": "2026-12-08T12:00:00.000Z"
+    },
+    {
+      "id": "PPSA10621",
+      "titleId": "PPSA10621",
+      "name": "Lies of P Overture",
+      "team": "آفاق التعريب",
+      "version": "1.0",
+      "supportedUpdate": "01.012.000",
+      "format": "AFR",
+      "size": 161463595,
+      "sha256": "d7b092094ca1e7f620e1f8d4102933604d682e9477d6fbfb89fb509b78c83375",
+      "url": "https://github.com/LOCARDB/LOCARDB/releases/download/packs/PPSA10621_T1.0_G01.012.000_HUMAN_074f5f.zip",
+      "api": "https://api.github.com/repos/LOCARDB/LOCARDB/releases/assets/852035348",
+      "icon": "media/icons/mxf45iki-a36b.jpg",
+      "screenshots": [
+        "media/shots/mxf45kxx-cyq9.jpg",
+        "media/shots/mxf45ky2-cudd.jpg",
+        "media/shots/mxf45ky8-gx1u.jpg",
+        "media/shots/mxf45kyc-o2u1.jpg",
+        "media/shots/mxf45kyi-3cob.jpg",
+        "media/shots/mxf45kyp-by9b.jpg",
+        "media/shots/mxf45kyu-e5pd.jpg",
+        "media/shots/mxf45kyz-fi09.jpg",
+        "media/shots/mxf45kz7-ttf0.jpg",
+        "media/shots/mxf45kzc-gc2p.jpg",
+        "media/shots/mxf45kzf-y8uo.jpg",
+        "media/shots/mxf45kzn-8zxy.jpg",
+        "media/shots/mxf45kzr-uvum.jpg",
+        "media/shots/mxf45kzv-5s3h.jpg"
+      ],
+      "iconSha256": "1205c436ba99af3a1b33cfb94ece487cac5ecb3ad2318cad40e65f15b991943a",
+      "screenshotsSha256": [
+        "0ad9f6f24c4c5e789e3f2d617cffbe42d8c571dd1c503e23b679242af95e141e",
+        "0eba0359ca80f36ef9668eba522a1d72bf0f45bf4d01b14e839c44ca8044cc71",
+        "75cbf2770acfaa4aba8ca1d158453615349333f58186129b153caba2c9d81426",
+        "fdc57be292cbd170c4e64c2dfb6cdf737372927a9e3adca54598001cb1efb9bd",
+        "b730263af8ad7cedc2cf9035d964c350e1a94594ef7c43faa2230b189d703dce",
+        "e587e8c30bbc189ba61cac857f1a746d3e443188d08e9ed0d6a087e6786e57f2",
+        "899412d828a69f67bdc4cbad0db297c67bdd5ba1b9cb57d5e827759c71859e00",
+        "fa1b65ac0cfbf6512a1a425d60b1ba8fbd76ffb40c8111123d091ad9703b4782",
+        "5f9e84fbc6c8397c37947e505496ce0d886a9f89e8bd1e042e85fd5bd93a7e4a",
+        "e8c36962de58a38b451bf83d8222cfedc2b7c351aaceb91e94952841d393ea09",
+        "aee978aa0a6cfba24f032b91120a8fddc43e84042b780fbcdecb6a2b4d5bd842",
+        "37e0bba78ac487adf3e27bc3d057d55f0555a35d26172028918590adf0cd79b0",
+        "f24a7de88f7b4cefc06276a1992d29ab111eab533d4553c5afe46357efd0dbab",
+        "efcf0a3706e2824f70f9ca85d155fdd1b01c9ea94dd80084822976e8d28dcd88"
+      ],
+      "description": "",
+      "readme": "",
+      "origin": "community",
+      "translationType": "human",
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "parts": [],
+      "mirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.131112059/PPSA10621_T1.0_G01.012.000_HUMAN_074f5f.zip"
+      ],
+      "downloads": 0,
+      "addedAt": "2026-12-08T12:00:00.000Z"
     }
   ],
-  "sig": "0ec38883b273a0fdec6b7927e358c36983c03aea2201ad360da03708596c0f9f2273a3b10a81883f541ffd3f67f84c988c9985112a61bb08ac7d07bf663d230c"
+  "sig": "7cef2146cbb61a1ede4bf0787b84bc2c83a090ece6b587f421fec778533b13a7f136b49a397d6eb1418393b6b77c08c28b34b4d439b27935b879396b8233b004"
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T19:46:22.771Z",
+  "updatedAt": "2026-12-08T19:50:55.694Z",
   "packs": [
     {
       "id": "CUSA16746",
@@ -3387,5 +3387,5 @@
     }
   ],
   "minAppVersion": "1.06",
-  "sig": "85f6c3b154146ebd1ec73b7eb4cd4e6b66e9b882f9b0948999f493b633950eaffcab49e794af5aa135864d3213a8aefcc97ff2ebacf1ef0a6d4e6480ca0e130d"
+  "sig": "2f14cde0a3f69e03786a82d8b596508196af76e3ddc1a8296e814f0c6208501593c38116f80d4220652b4b35c107aae1768e314313b6189a47d6a0358de6850f"
 }
