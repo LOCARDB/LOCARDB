@@ -1,6 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T22:47:50.148Z",
-  "packs": [],
-  "sig": "b9fb24682e242b3cade636473bd9656822dc285de8fb0f7793b775d24fffc7588acaac4dd2a06b8189e9b69aafa105e1814136b35d4d4d2465ab6ee4b225f10e"
+  "updatedAt": "2026-12-08T19:46:13.508Z",
+  "packs": [
+    {
+      "id": "PPSA02343",
+      "titleId": "PPSA02343",
+      "name": "It Takes Two",
+      "team": "نديم قيروط",
+      "version": "1.0",
+      "supportedUpdate": "01.200.000",
+      "format": "AFR",
+      "size": 6303666,
+      "sha256": "408b307f754d6a99131c2f97d95286aea3f6ea639966bccd1fa72ca5068c49ed",
+      "url": "https://github.com/LOCARDB/LOCARDB/releases/download/packs/PPSA02343_T1.0_G01.200.000_HUMAN_0a9606.zip",
+      "api": "https://api.github.com/repos/LOCARDB/LOCARDB/releases/assets/852021772",
+      "icon": "media/icons/mxf3xxy0-7hiq.png",
+      "screenshots": [
+        "media/shots/mxf3y0f4-zvly.jpg",
+        "media/shots/mxf3y0fe-8jah.jpg",
+        "media/shots/mxf3y0fk-inqu.jpg"
+      ],
+      "iconSha256": "339123b340db5d2ed92744cfa3d46c387d4894a6b94b2c26e78717e6fa446fcd",
+      "screenshotsSha256": [
+        "742185965bcc0dcd2bf875b7cdb69c4f394fac09559926daffbde9219f1f068e",
+        "dd92ce28ee4763743ccdddc0ba99beda6bbb23f6839c37a5c694d598ba5dc04f",
+        "692232189ff7957c2119389b7eec56fc57f23d02212c47c06f1892652722753d"
+      ],
+      "description": "التعريب من نديم قيروط — الترجمة الأصلية\nآدم — الخط\nمهند — المخطوطة\n\nنقل التعريب إلى PS5\n- سجاد رحيم\n\n\n",
+      "readme": "",
+      "origin": "community",
+      "translationType": "human",
+      "genres": [
+        "adventure",
+        "story",
+        "puzzle"
+      ],
+      "parts": [],
+      "mirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.248230560/PPSA02343_T1.0_G01.200.000_HUMAN_0a9606.zip"
+      ],
+      "downloads": 0,
+      "addedAt": "2026-12-08T12:00:00.000Z"
+    }
+  ],
+  "sig": "a4e1d6467faad8ed61cce8669f87482e62bc41ec563fb05816a411826cf5f3534667d0412f40ff8bf757d70c75c3cd30d8ae9d56accec574f5765e0874676106"
 }
