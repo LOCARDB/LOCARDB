@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T19:54:24.316Z",
+  "updatedAt": "2026-12-08T19:59:28.599Z",
   "packs": [
     {
       "id": "PPSA02343",
@@ -102,7 +102,62 @@
       ],
       "downloads": 0,
       "addedAt": "2026-12-08T12:00:00.000Z"
+    },
+    {
+      "id": "PPSA09826",
+      "titleId": "PPSA09826",
+      "name": "Gothic 1 Remake",
+      "team": "AsmarGamesAR",
+      "version": "1.0",
+      "supportedUpdate": "01.000.015",
+      "format": "AFR",
+      "size": 45803666,
+      "sha256": "1ea63ca13ae8ffba47fd870899895ebc5b22b9b085ce373a5c10ae7b639d85ca",
+      "url": "https://github.com/LOCARDB/LOCARDB/releases/download/packs/PPSA09826_T1.0_G01.000.015_AI_AsmarGamesAR.zip",
+      "api": "https://api.github.com/repos/LOCARDB/LOCARDB/releases/assets/852065514",
+      "icon": "media/icons/mxf4gw5e-li2s.jpg",
+      "screenshots": [
+        "media/shots/mxf4h09l-hs5r.jpg",
+        "media/shots/mxf4h09q-xdxp.jpg",
+        "media/shots/mxf4h09u-crlx.jpg",
+        "media/shots/mxf4h0a3-2oux.jpg",
+        "media/shots/mxf4h0a9-rxog.jpg",
+        "media/shots/mxf4h0aj-hexq.jpg",
+        "media/shots/mxf4h0aq-r4hb.jpg",
+        "media/shots/mxf4h0aw-5g1t.jpg",
+        "media/shots/mxf4h0b4-rcx1.jpg",
+        "media/shots/mxf4h0bc-nl35.jpg",
+        "media/shots/mxf4h0bm-y2zn.jpg"
+      ],
+      "iconSha256": "5b9a66b24f0e9feec9b36d17ca892da124a36c6674819dbaaab16e1090b5aeb8",
+      "screenshotsSha256": [
+        "f72f2fd796e74a34e72d9c6779194083d7ebe54649a4b80e8ce74c0086b2573e",
+        "65a74f94d76d50c22de4ef0bb031f596d83c0471a0031671ce9b4551cef0b846",
+        "8fc0740c56e295a5532512667515686cd2634ccf235c1b7a2cf787a6e759b989",
+        "96e128f753c095d3f660b5ce6a0b62a61eb5419993d8410906491e365eef3400",
+        "41cbdeaa0c299d526879a174cb7b297560a0853ba365afc0d501a30ee04540fc",
+        "dd030b62ff4b84241add9d087f9e3973fb9ec214dbc1aaf0cf451f580568744f",
+        "fac5f3711dcfa589ff9b4ef9a0926d4301fc0d8955243c05c31ee675ab6ea9fa",
+        "870207a249661c4edaee2b9bacd0ab3e742a447842f8ebae441e44019c4aafa8",
+        "df63dc6c9049284163d74ab16d168553e0298c118ea095974fd12fd5c2193f9a",
+        "9256c51854d98b2bd64ddabc917576b1c9305ecb97f16503feeea87e73195711",
+        "d87673428b04b311be5a10c6c86a1c401417c490dbb1b5ce3516f70082941caa"
+      ],
+      "description": "التعريب من اسمر (Asmar)\n\nنقل التعريب إلى PS5\n- سجاد رحيم",
+      "readme": "",
+      "origin": "community",
+      "translationType": "machine",
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "parts": [],
+      "mirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.225208399/PPSA09826_T1.0_G01.000.015_AI_AsmarGamesAR.zip"
+      ],
+      "downloads": 0,
+      "addedAt": "2026-12-08T12:00:00.000Z"
     }
   ],
-  "sig": "9feea6624926870df6292b0cc487d950d7b3afc7e0f1ab9f820796432744da3d138d7668cdafc373dec3a8eb3a2d6135ec55bd45f725e5a088f292b470ff5e0b"
+  "sig": "61e70fb754b816834305deb5d5bb92d585345cdd4226ff197072011046de46ea9f314d39262249f67356726fe05640eaa8c835a040aa1737bfe9265092688800"
 }

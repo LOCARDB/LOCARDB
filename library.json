@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T19:54:24.305Z",
+  "updatedAt": "2026-12-08T19:59:28.581Z",
   "packs": [
     {
       "id": "CUSA16746",
@@ -1295,7 +1295,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.234393959/CUSA01004_T1.0_G1.01_AI_t3reebgames.zip"
       ],
-      "downloads": 1040,
+      "downloads": 1042,
       "addedAt": "2026-11-04T12:00:00.000Z"
     },
     {
@@ -1508,7 +1508,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.38452166/CUSA26615_T1.4_G1.07_HUMAN_fb1187.zip"
       ],
-      "downloads": 1450,
+      "downloads": 1452,
       "downloadsBase": 506,
       "addedAt": "2026-11-12T12:00:00.000Z"
     },
@@ -3387,5 +3387,5 @@
     }
   ],
   "minAppVersion": "1.06",
-  "sig": "f48b9d8da9ad67628813a65ba4741267c1ff1e5b09fa186346d9ac95ee2005986186163a6e3e13b86254cbdb001e9cc0dafd1bdc199badc33f81a7f2eccbdb0a"
+  "sig": "ce0d8a9b277d5afb9d796c72ba9df0ddac45b3b83873d5d4d0a3daf8a290da70ce0d7a5fe92bda10af4bb87ac58e56ad633855831f80ee53e80712d94eed9b04"
 }
