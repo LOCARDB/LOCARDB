@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T19:50:55.704Z",
+  "updatedAt": "2026-12-08T19:54:24.316Z",
   "packs": [
     {
       "id": "PPSA02343",
@@ -53,7 +53,7 @@
       "size": 161463595,
       "sha256": "d7b092094ca1e7f620e1f8d4102933604d682e9477d6fbfb89fb509b78c83375",
       "url": "https://github.com/LOCARDB/LOCARDB/releases/download/packs/PPSA10621_T1.0_G01.012.000_HUMAN_074f5f.zip",
-      "api": "https://api.github.com/repos/LOCARDB/LOCARDB/releases/assets/852035348",
+      "api": "https://api.github.com/repos/LOCARDB/LOCARDB/releases/assets/852047657",
       "icon": "media/icons/mxf45iki-a36b.jpg",
       "screenshots": [
         "media/shots/mxf45kxx-cyq9.jpg",
@@ -88,7 +88,7 @@
         "f24a7de88f7b4cefc06276a1992d29ab111eab533d4553c5afe46357efd0dbab",
         "efcf0a3706e2824f70f9ca85d155fdd1b01c9ea94dd80084822976e8d28dcd88"
       ],
-      "description": "",
+      "description": "نقل التعريب إلى منصة PS5: سجاد رحيم\n\nفريق العمل\n\nالترجمة:\n\nM2D | YPS | أحمد خالد | Abdul Haq | House | Mska Flash | reaperu2o | Mejo\n\nالبرمجة:\n\nAbdul Haq | M2D\n\nالتدقيق:\n\nYPS | M2D\n\nتجربة التعريب واستخراج الأخطاء:\n\nAbdul Haq | YPS | M2D\n\nترجمة وتعريب الصور:\n\nYahya | ACHRAFninf | R I T O | Usednoo\n\nتصميم الشعار العربي:\n\nR I T O\n\nتصميم فيديوهات التعريب:\n\nR I T O | Abdul Haq\n\nبرمجة المثبت:\n\nmaxarJH",
       "readme": "",
       "origin": "community",
       "translationType": "human",
@@ -104,5 +104,5 @@
       "addedAt": "2026-12-08T12:00:00.000Z"
     }
   ],
-  "sig": "7cef2146cbb61a1ede4bf0787b84bc2c83a090ece6b587f421fec778533b13a7f136b49a397d6eb1418393b6b77c08c28b34b4d439b27935b879396b8233b004"
+  "sig": "9feea6624926870df6292b0cc487d950d7b3afc7e0f1ab9f820796432744da3d138d7668cdafc373dec3a8eb3a2d6135ec55bd45f725e5a088f292b470ff5e0b"
 }

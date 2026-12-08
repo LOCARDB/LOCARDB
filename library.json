@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T19:50:55.694Z",
+  "updatedAt": "2026-12-08T19:54:24.305Z",
   "packs": [
     {
       "id": "CUSA16746",
@@ -329,7 +329,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.118126069/CUSA02320_T1.0_G1.02_AI_ArgosOs.zip"
       ],
-      "downloads": 1708,
+      "downloads": 1710,
       "addedAt": "2026-10-22T21:29:37.000Z"
     },
     {
@@ -3167,7 +3167,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.257979365/CUSA00411_T1.0_G1.57_HUMAN_fb1187.zip"
       ],
-      "downloads": 3276,
+      "downloads": 3278,
       "addedAt": "2026-11-25T12:00:00.000Z"
     },
     {
@@ -3387,5 +3387,5 @@
     }
   ],
   "minAppVersion": "1.06",
-  "sig": "2f14cde0a3f69e03786a82d8b596508196af76e3ddc1a8296e814f0c6208501593c38116f80d4220652b4b35c107aae1768e314313b6189a47d6a0358de6850f"
+  "sig": "f48b9d8da9ad67628813a65ba4741267c1ff1e5b09fa186346d9ac95ee2005986186163a6e3e13b86254cbdb001e9cc0dafd1bdc199badc33f81a7f2eccbdb0a"
 }
