@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T17:14:33.402Z",
+  "updatedAt": "2026-12-09T17:43:53.176Z",
   "packs": [
     {
       "id": "PPSA02343",
@@ -215,7 +215,57 @@
       ],
       "downloads": 0,
       "addedAt": "2026-12-09T12:00:00.000Z"
+    },
+    {
+      "id": "PPSA37142",
+      "titleId": "PPSA37142",
+      "name": "Agefield High Rock the School",
+      "team": "Dhahab Store",
+      "version": "1.0",
+      "supportedUpdate": "01.000.000",
+      "format": "OT",
+      "size": 24759987,
+      "sha256": "9454056949558b2af3d69700a7186e7839dfe349e41e018f4816351242ab97d7",
+      "url": "https://github.com/LOCARDB/LOCARDB/releases/download/packs/PPSA37142_T1.0_G01.000.000_AI_DhahabStore.zip",
+      "api": "https://api.github.com/repos/LOCARDB/LOCARDB/releases/assets/856507400",
+      "icon": "media/icons/mxgf1a9o-cbwj.jpg",
+      "screenshots": [
+        "media/shots/mxgf1eac-7ln2.jpg",
+        "media/shots/mxgf1eak-ub86.jpg",
+        "media/shots/mxgf1eap-5rkw.jpg",
+        "media/shots/mxgf1eat-pyen.jpg",
+        "media/shots/mxgf1eb0-z23i.jpg",
+        "media/shots/mxgf1eb6-4pqn.jpg",
+        "media/shots/mxgf1eba-mx0o.jpg",
+        "media/shots/mxgf1ebg-m9y0.jpg",
+        "media/shots/mxgf1ebm-gk9q.jpg"
+      ],
+      "iconSha256": "f72a9c218f623f613cfba0420d11f2a05a16da6ef0900675d049453282898f4e",
+      "screenshotsSha256": [
+        "b91ecbbbccb1da54436a0bcc8afaaae2d97cba661863b99d56de7a4581c28342",
+        "0b9b40314e590c0a522d96a623211607d7ba5657d0e1a79cc4f57f64a729c6b1",
+        "aff2fac788bce3e69c3a5e70d06e2301274f3a0ad95d71c81f65f7ff12e5bcc1",
+        "7fb0ad65f576ab648408b6498b45f5418a49b8b200fa3a33d369d38e8f5fe34d",
+        "62d69148b92f58495ce9d37ce155a81f248c9e46903b4956dfc2a117a48882e6",
+        "03a76c3f8b39dd08c5ec518f33e2ad8ea9b5e060e596433e85c9965c82ac7153",
+        "3dcb45dd0c491c670de7c330ec2d43024afc192c0b9d46785fbb7993ecb170c9",
+        "bb47c72724d6e2ff02b133835c0e94e65284521362bb010349305a190b40e06b",
+        "9ad8f3b9a993ff9df26f4dd3f00429ec48fdfa17c61ad7cbe44e2504176a8e77"
+      ],
+      "description": "التعريب من ذهب ستور (Dhahab Store)\n\nنقل التعريب إلى PS5\n- سجاد رحيم",
+      "readme": "",
+      "origin": "community",
+      "translationType": "machine",
+      "genres": [
+        "adventure"
+      ],
+      "parts": [],
+      "mirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.193874270/PPSA37142_T1.0_G01.000.000_AI_DhahabStore.zip"
+      ],
+      "downloads": 0,
+      "addedAt": "2026-12-09T12:00:00.000Z"
     }
   ],
-  "sig": "34a6ede87ce81aa8fee47031f34a6c8e10c17c3d8be2f71a08b33718358bd7417fd6d994064dbbef9e27f0b39ee64a878b0a65d54ad892fd84b29b9867fcba0f"
+  "sig": "e794bc9f53da01d63d3010cc831fc80896e19ec3d43e6d49066191bf9cf8b04346b05710eef820af1f6bd94c5eb245a2f74035e3cde4aaac39d15426105d0405"
 }
