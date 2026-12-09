@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T17:43:53.176Z",
+  "updatedAt": "2026-12-09T22:16:25.057Z",
   "packs": [
     {
       "id": "PPSA02343",
@@ -25,6 +25,20 @@
         "742185965bcc0dcd2bf875b7cdb69c4f394fac09559926daffbde9219f1f068e",
         "dd92ce28ee4763743ccdddc0ba99beda6bbb23f6839c37a5c694d598ba5dc04f",
         "692232189ff7957c2119389b7eec56fc57f23d02212c47c06f1892652722753d"
+      ],
+      "iconMirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.54071867/mxf3xxy0-7hiq.png"
+      ],
+      "screenshotsMirrors": [
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.121772121/mxf3y0f4-zvly.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.232336610/mxf3y0fe-8jah.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.110240545/mxf3y0fk-inqu.jpg"
+        ]
       ],
       "description": "التعريب من نديم قيروط — الترجمة الأصلية\nآدم — الخط\nمهند — المخطوطة\n\nنقل التعريب إلى PS5\n- سجاد رحيم\n\n\n",
       "readme": "",
@@ -88,6 +102,53 @@
         "f24a7de88f7b4cefc06276a1992d29ab111eab533d4553c5afe46357efd0dbab",
         "efcf0a3706e2824f70f9ca85d155fdd1b01c9ea94dd80084822976e8d28dcd88"
       ],
+      "iconMirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.18897987/mxf45iki-a36b.jpg"
+      ],
+      "screenshotsMirrors": [
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.11378543/mxf45kxx-cyq9.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.15441973/mxf45ky2-cudd.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.123518759/mxf45ky8-gx1u.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.266098622/mxf45kyc-o2u1.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.192086627/mxf45kyi-3cob.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.240680588/mxf45kyp-by9b.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.144261421/mxf45kyu-e5pd.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.262256218/mxf45kyz-fi09.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.100264015/mxf45kz7-ttf0.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.244070038/mxf45kzc-gc2p.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.183408522/mxf45kzf-y8uo.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.58592186/mxf45kzn-8zxy.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.254060510/mxf45kzr-uvum.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.251457699/mxf45kzv-5s3h.jpg"
+        ]
+      ],
       "description": "نقل التعريب إلى منصة PS5: سجاد رحيم\n\nفريق العمل\n\nالترجمة:\n\nM2D | YPS | أحمد خالد | Abdul Haq | House | Mska Flash | reaperu2o | Mejo\n\nالبرمجة:\n\nAbdul Haq | M2D\n\nالتدقيق:\n\nYPS | M2D\n\nتجربة التعريب واستخراج الأخطاء:\n\nAbdul Haq | YPS | M2D\n\nترجمة وتعريب الصور:\n\nYahya | ACHRAFninf | R I T O | Usednoo\n\nتصميم الشعار العربي:\n\nR I T O\n\nتصميم فيديوهات التعريب:\n\nR I T O | Abdul Haq\n\nبرمجة المثبت:\n\nmaxarJH",
       "readme": "",
       "origin": "community",
@@ -142,6 +203,44 @@
         "df63dc6c9049284163d74ab16d168553e0298c118ea095974fd12fd5c2193f9a",
         "9256c51854d98b2bd64ddabc917576b1c9305ecb97f16503feeea87e73195711",
         "d87673428b04b311be5a10c6c86a1c401417c490dbb1b5ce3516f70082941caa"
+      ],
+      "iconMirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.96052843/mxf4gw5e-li2s.jpg"
+      ],
+      "screenshotsMirrors": [
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.259191549/mxf4h09l-hs5r.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.106591481/mxf4h09q-xdxp.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.150734656/mxf4h09u-crlx.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.158208655/mxf4h0a3-2oux.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.68992490/mxf4h0a9-rxog.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.231747766/mxf4h0aj-hexq.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.262954807/mxf4h0aq-r4hb.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.141566074/mxf4h0aw-5g1t.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.234241478/mxf4h0b4-rcx1.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.153447505/mxf4h0bc-nl35.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.226977588/mxf4h0bm-y2zn.jpg"
+        ]
       ],
       "description": "التعريب من اسمر (Asmar)\n\nنقل التعريب إلى PS5\n- سجاد رحيم",
       "readme": "",
@@ -202,6 +301,50 @@
         "be850ad0063b85c210ed0adf4ecc2a036c1e7835465bbe80412a45e9ae9d5e67",
         "cf4893bff3706e238688d1df81f289fc461a531726d85502c88747b4146beef9"
       ],
+      "iconMirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.71497995/mxgdys7a-4lf5.jpg"
+      ],
+      "screenshotsMirrors": [
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.261096041/mxgdz26d-q0do.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.185364966/mxgdz26n-tjuu.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.230458598/mxgdz26v-ckl2.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.206672727/mxgdz270-006h.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.206649231/mxgdz273-dvdk.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.173771995/mxgdz277-a7om.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.215829848/mxgdz27c-nihx.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.267695881/mxgdz27g-ez4z.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.131754833/mxgdz27k-nwm4.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.186023322/mxgdz27p-vqrq.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.266060691/mxgdz27u-xim4.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.199774381/mxgdz27y-ehg1.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.217352507/mxgdz282-ywzg.jpg"
+        ]
+      ],
       "description": "التعريب من ذهب ستور (Dhahab Store)\n\nنقل التعريب إلى PS5\n- سجاد رحيم",
       "readme": "",
       "origin": "community",
@@ -252,6 +395,38 @@
         "bb47c72724d6e2ff02b133835c0e94e65284521362bb010349305a190b40e06b",
         "9ad8f3b9a993ff9df26f4dd3f00429ec48fdfa17c61ad7cbe44e2504176a8e77"
       ],
+      "iconMirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.259172802/mxgf1a9o-cbwj.jpg"
+      ],
+      "screenshotsMirrors": [
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.194112699/mxgf1eac-7ln2.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.12170243/mxgf1eak-ub86.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.184496044/mxgf1eap-5rkw.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.133892822/mxgf1eat-pyen.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.103639316/mxgf1eb0-z23i.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.3831491/mxgf1eb6-4pqn.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.64795741/mxgf1eba-mx0o.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.196377714/mxgf1ebg-m9y0.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.162369339/mxgf1ebm-gk9q.jpg"
+        ]
+      ],
       "description": "التعريب من ذهب ستور (Dhahab Store)\n\nنقل التعريب إلى PS5\n- سجاد رحيم",
       "readme": "",
       "origin": "community",
@@ -267,5 +442,5 @@
       "addedAt": "2026-12-09T12:00:00.000Z"
     }
   ],
-  "sig": "e794bc9f53da01d63d3010cc831fc80896e19ec3d43e6d49066191bf9cf8b04346b05710eef820af1f6bd94c5eb245a2f74035e3cde4aaac39d15426105d0405"
+  "sig": "274d70e4b4faa5b06b8bbf4ff89b6f1eec422a8c06ce65237a1050fd2008c2f2b58b63bc025d2ec73fee65a690d28d9e94f4e998802ba0740c1a0e8232e5a60f"
 }
