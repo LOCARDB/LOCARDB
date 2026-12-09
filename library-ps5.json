@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T19:59:28.599Z",
+  "updatedAt": "2026-12-09T17:14:33.402Z",
   "packs": [
     {
       "id": "PPSA02343",
@@ -39,7 +39,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.248230560/PPSA02343_T1.0_G01.200.000_HUMAN_0a9606.zip"
       ],
-      "downloads": 0,
+      "downloads": 2,
       "addedAt": "2026-12-08T12:00:00.000Z"
     },
     {
@@ -155,9 +155,67 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.225208399/PPSA09826_T1.0_G01.000.015_AI_AsmarGamesAR.zip"
       ],
-      "downloads": 0,
+      "downloads": 2,
       "addedAt": "2026-12-08T12:00:00.000Z"
+    },
+    {
+      "id": "PPSA24096",
+      "titleId": "PPSA24096",
+      "name": "Cronos The New Dawn",
+      "team": "Dhahab Store",
+      "version": "1.0",
+      "supportedUpdate": "01.010.000",
+      "format": "OT",
+      "size": 45016968,
+      "sha256": "5e0ffcd77060a726814ed90e338592a7c6837564d28a90baae43b927009e6f3a",
+      "url": "https://github.com/LOCARDB/LOCARDB/releases/download/packs/PPSA24096_T1.0_G01.010.000_AI_DhahabStore.zip",
+      "api": "https://api.github.com/repos/LOCARDB/LOCARDB/releases/assets/856398299",
+      "icon": "media/icons/mxgdys7a-4lf5.jpg",
+      "screenshots": [
+        "media/shots/mxgdz26d-q0do.jpg",
+        "media/shots/mxgdz26n-tjuu.jpg",
+        "media/shots/mxgdz26v-ckl2.jpg",
+        "media/shots/mxgdz270-006h.jpg",
+        "media/shots/mxgdz273-dvdk.jpg",
+        "media/shots/mxgdz277-a7om.jpg",
+        "media/shots/mxgdz27c-nihx.jpg",
+        "media/shots/mxgdz27g-ez4z.jpg",
+        "media/shots/mxgdz27k-nwm4.jpg",
+        "media/shots/mxgdz27p-vqrq.jpg",
+        "media/shots/mxgdz27u-xim4.jpg",
+        "media/shots/mxgdz27y-ehg1.jpg",
+        "media/shots/mxgdz282-ywzg.jpg"
+      ],
+      "iconSha256": "442f90b74addcd912ef41cb2e9d10bfd51716891f5f987457f3d7c794751c54f",
+      "screenshotsSha256": [
+        "f90026952cef576c729008c4a39d87df386f66f0b97208553f4770dd0ee83f19",
+        "b0c71e65c753adcc2fa2bd3e6be9d0aed67ce49f117642b1d4510983ddd6767c",
+        "dbc84e6e823a285634a2437dab3a143185d8c9c5e9dd291f382a600d25577886",
+        "c519357fe5bdfcee1f354200a26446e186a7977b7e1dcc79a4f5a6f4626d8ca2",
+        "c51378f21ab62b015a677ca31e636705102f61ecad08fc3e14f15570e6d28405",
+        "a5b8cdb05aad7bfa59a9fb2e3de4b0f26c8722ee44e8dc3730a5e916847b9276",
+        "cdd4d58923483c1bbf236cc34489d57415d206dd4097af1a28600e4649b07c7f",
+        "ff4b709fbf1aa87cac11243d1e5bb27fb3ab963577644dc796f84f1c0bdcc75a",
+        "7da6b51274d88deb300951bbdb806cd1b0c5ff3f478c208de6640898d3d3dcef",
+        "b167d9aad81cd33d101c8139751d46114452ea349fd5bf383b907ffb54eb8f1f",
+        "fdbc393287cdb5ac6b0c427de7f77ac5fc048b268e398e541d53dd09067a3734",
+        "be850ad0063b85c210ed0adf4ecc2a036c1e7835465bbe80412a45e9ae9d5e67",
+        "cf4893bff3706e238688d1df81f289fc461a531726d85502c88747b4146beef9"
+      ],
+      "description": "التعريب من ذهب ستور (Dhahab Store)\n\nنقل التعريب إلى PS5\n- سجاد رحيم",
+      "readme": "",
+      "origin": "community",
+      "translationType": "machine",
+      "genres": [
+        "horror"
+      ],
+      "parts": [],
+      "mirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.83892402/PPSA24096_T1.0_G01.010.000_AI_DhahabStore.zip"
+      ],
+      "downloads": 0,
+      "addedAt": "2026-12-09T12:00:00.000Z"
     }
   ],
-  "sig": "61e70fb754b816834305deb5d5bb92d585345cdd4226ff197072011046de46ea9f314d39262249f67356726fe05640eaa8c835a040aa1737bfe9265092688800"
+  "sig": "34a6ede87ce81aa8fee47031f34a6c8e10c17c3d8be2f71a08b33718358bd7417fd6d994064dbbef9e27f0b39ee64a878b0a65d54ad892fd84b29b9867fcba0f"
 }
