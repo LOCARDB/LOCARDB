@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T23:10:26.128Z",
+  "updatedAt": "2026-12-11T23:48:20.854Z",
   "packs": [
     {
       "id": "PPSA02343",
@@ -532,7 +532,95 @@
       ],
       "downloads": 0,
       "addedAt": "2026-12-12T12:00:00.000Z"
+    },
+    {
+      "id": "PPSA29343",
+      "titleId": "PPSA29343",
+      "name": "Beast of Reincarnation",
+      "team": "AsmarGamesAR",
+      "version": "1.0",
+      "supportedUpdate": "01.000.000",
+      "format": "OT",
+      "size": 134212818,
+      "sha256": "0a8b5f231a4c03df6fa46d011a415cdbb83e8a4b82c2e89cdb3ded6859df61a7",
+      "url": "https://github.com/LOCARDB/LOCARDB/releases/download/packs/PPSA29343_T1.0_G01.000.000_AI_AsmarGamesAR.zip",
+      "api": "https://api.github.com/repos/LOCARDB/LOCARDB/releases/assets/867784851",
+      "icon": "media/icons/mxjmxaqg-dux5.jpg",
+      "screenshots": [
+        "media/shots/mxjmxe7f-zwzm.jpg",
+        "media/shots/mxjmxe7k-elcd.jpg",
+        "media/shots/mxjmxe7p-oqsv.jpg",
+        "media/shots/mxjmxe7u-9l7r.jpg",
+        "media/shots/mxjmxe81-z5nb.jpg",
+        "media/shots/mxjmxe85-yfdz.jpg",
+        "media/shots/mxjmxe88-1d9h.jpg",
+        "media/shots/mxjmxe8a-5rxp.jpg",
+        "media/shots/mxjmxe8j-pkk4.jpg",
+        "media/shots/mxjmxe8n-n6y0.jpg",
+        "media/shots/mxjmxe8s-q4sm.jpg",
+        "media/shots/mxjmxe91-xbb1.jpg"
+      ],
+      "iconSha256": "a5e3c78a7ae929caae14f53115765cc82c78fad53610433b496bb39b6bd0a399",
+      "screenshotsSha256": [
+        "7f3700db4abcaab277a0b19499cdd14eb3a5709048751ee171c0a833133c94bd",
+        "56778f9b009d77929908e24cc473bb1692654704e4c3a09762d4c6ac3164c8d4",
+        "e0b593605c017c70716f081cb24ba95c090a71572e488803dd3cbde1dad46868",
+        "fad97645cbc8b5b3383e223501bdd65d3f212da146123e6ef605076271cae60b",
+        "77f1f90a704ec9bc84038d5749d792273da68c2efa6d5695a6a6089f36b6d22e",
+        "1a95140e729f06ddc63e6f170eb95b50bead022089380fd5070d17b54b26b06f",
+        "21a047f081f659a3e6810e35048fc857f12d0ab3ba1d0813a0e4e134668b0c72",
+        "a5dbe2b8b00fe451f1d000a5cbb9c07cd1b84106951c39ccdfd658324e80127c",
+        "3e4155b062b0795216b1f0cd81f7b1e0955c7e0756ac0342f2fb19d18a82ec99",
+        "a8bf958f23c28b19faaf3575933e72069b0829579e76104f05afd5efc0268958",
+        "8e23cd5159cc312c4366070d0a17ced6baec5fcf79eba11825a90f3acbf242e7",
+        "e31e5ea1c618673f33af7defce1e31ac22e9a88c9f17d1795cee761868db5854"
+      ],
+      "screenshotsMirrors": [
+        [],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.90667257/mxjmxe7k-elcd.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.235624758/mxjmxe7p-oqsv.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.263034724/mxjmxe7u-9l7r.jpg"
+        ],
+        [],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.27873600/mxjmxe85-yfdz.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.35259519/mxjmxe88-1d9h.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.173915691/mxjmxe8a-5rxp.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.65279323/mxjmxe8j-pkk4.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.176945496/mxjmxe8n-n6y0.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.149044437/mxjmxe8s-q4sm.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.238151146/mxjmxe91-xbb1.jpg"
+        ]
+      ],
+      "description": "التعريب من اسمر (Asmar)\n\nنقل التعريب إلى PS5\n- سجاد رحيم",
+      "readme": "",
+      "origin": "community",
+      "translationType": "machine",
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "parts": [],
+      "downloads": 0,
+      "addedAt": "2026-12-12T12:00:00.000Z"
     }
   ],
-  "sig": "2d6760d2685d66edd6e0b2aca4f14fb5f43495a272a4e8dc030920ef38503655c5fb1140c7aa2fa31fb3d3a4be2ad2b550f49b0b5746431730296d5474ccba06"
+  "sig": "677f3ecf69a22627b77d25626ed85b6fb04317e6623650a5b10b96f85883374c13e38e8a3b972f4b234a4d673a13ad3b919bc0de40c43d9d9627376267ca970a"
 }

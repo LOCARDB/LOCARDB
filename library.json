@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T23:10:26.047Z",
+  "updatedAt": "2026-12-11T23:48:20.742Z",
   "packs": [
     {
       "id": "CUSA16746",
@@ -56,7 +56,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.69166618/CUSA16746_T1.0_G1.03.zip"
       ],
-      "downloads": 3276,
+      "downloads": 3278,
       "addedAt": "2026-10-22T10:46:47.000Z"
     },
     {
@@ -115,7 +115,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.242269463/CUSA36843_T1.0_G1.04.zip"
       ],
-      "downloads": 5403,
+      "downloads": 5407,
       "addedAt": "2026-10-21T18:34:26.000Z"
     },
     {
@@ -232,7 +232,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.263506619/CUSA10812_T1.0_G1.00.zip"
       ],
-      "downloads": 1489,
+      "downloads": 1491,
       "addedAt": "2026-10-21T18:55:21.000Z"
     },
     {
@@ -737,7 +737,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.217255454/CUSA03309_T1.0_G1.03_HUMAN_3arabiGames.zip"
       ],
-      "downloads": 665,
+      "downloads": 669,
       "addedAt": "2026-10-24T00:07:18.000Z"
     },
     {
@@ -1467,7 +1467,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.24007939/CUSA08004_T1.0_G1.01_HUMAN_ARTeam.zip"
       ],
-      "downloads": 3159,
+      "downloads": 3161,
       "addedAt": "2026-10-27T11:00:23.000Z"
     },
     {
@@ -1599,7 +1599,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.258461865/CUSA13801_T1.4_G1.06_HUMAN_GamesinArabic.zip"
       ],
-      "downloads": 3064,
+      "downloads": 3066,
       "addedAt": "2026-10-27T23:42:00.000Z"
     },
     {
@@ -1989,7 +1989,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.79243703/CUSA26619_T1.4_G1.07_HUMAN_fb1187.zip"
       ],
-      "downloads": 4105,
+      "downloads": 4107,
       "downloadsBase": 952,
       "addedAt": "2026-11-12T12:00:00.000Z"
     },
@@ -2170,7 +2170,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.38452166/CUSA26615_T1.4_G1.07_HUMAN_fb1187.zip"
       ],
-      "downloads": 1521,
+      "downloads": 1523,
       "downloadsBase": 506,
       "addedAt": "2026-11-12T12:00:00.000Z"
     },
@@ -2443,7 +2443,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.170115653/CUSA06166_T1.0_G1.04_HUMAN_GamesinArabic.zip"
       ],
-      "downloads": 880,
+      "downloads": 882,
       "addedAt": "2026-11-06T12:00:00.000Z"
     },
     {
@@ -2602,7 +2602,7 @@
           ]
         }
       ],
-      "downloads": 4007,
+      "downloads": 4009,
       "addedAt": "2026-11-06T12:00:00.000Z"
     },
     {
@@ -2708,7 +2708,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.214812771/CUSA00556_T1.0_G1.11_HUMAN_GamesinArabic.zip"
       ],
-      "downloads": 5192,
+      "downloads": 5194,
       "addedAt": "2026-11-09T12:00:00.000Z"
     },
     {
@@ -3641,7 +3641,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.239284408/CUSA01009_T1.0_G1.01_HUMAN_074f5f.zip"
       ],
-      "downloads": 474,
+      "downloads": 476,
       "addedAt": "2026-11-15T12:00:00.000Z"
     },
     {
@@ -3857,7 +3857,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.166730738/CUSA01623_T1.0_G1.02_HUMAN_moradsalah.zip"
       ],
-      "downloads": 768,
+      "downloads": 770,
       "addedAt": "2026-11-16T12:00:00.000Z"
     },
     {
@@ -3975,7 +3975,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.192646510/CUSA07410_T1.0_G1.36_AI_a1800b.zip"
       ],
-      "downloads": 1112,
+      "downloads": 1116,
       "addedAt": "2026-11-19T12:00:00.000Z"
     },
     {
@@ -4093,7 +4093,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.117453349/CUSA07408_T1.0_G1.35_AI_a1800b.zip"
       ],
-      "downloads": 1434,
+      "downloads": 1436,
       "addedAt": "2026-11-19T12:00:00.000Z"
     },
     {
@@ -4586,7 +4586,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.8050797/CUSA07820_T1.0_G1.09_HUMAN_637d94.zip"
       ],
-      "downloads": 2005,
+      "downloads": 2013,
       "addedAt": "2026-11-21T12:00:00.000Z"
     },
     {
@@ -4898,7 +4898,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.257979365/CUSA00411_T1.0_G1.57_HUMAN_fb1187.zip"
       ],
-      "downloads": 3786,
+      "downloads": 3804,
       "addedAt": "2026-11-25T12:00:00.000Z"
     },
     {
@@ -5005,7 +5005,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.263034008/CUSA00411_T1.0_G1.00_HUMAN_fb1187.zip"
       ],
-      "downloads": 2987,
+      "downloads": 2997,
       "addedAt": "2026-11-25T12:00:00.000Z"
     },
     {
@@ -5169,7 +5169,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.146577409/CUSA01154_T1.0_G1.16_HUMAN_VHussainYazed0071AhmedUF.zip"
       ],
-      "downloads": 178,
+      "downloads": 180,
       "addedAt": "2026-11-29T12:00:00.000Z"
     },
     {
@@ -5301,5 +5301,5 @@
     }
   ],
   "minAppVersion": "1.06",
-  "sig": "15f862a072556fb9eacbd5203f3d743f8ac97b09dae82f9c18f79b52c44d7e27a933f4594619c4a6cab907b2e2ebc40b1ab765b48f7e9ba2fd5e2e5f1747970c"
+  "sig": "d64eecff9c6fcbbf9ae9c574d50c1c6c3cd3dbf286d328c8e703b30283061822719b31d41029934636ac667ea15e21c9a6579cde1cd9b8e6a38537ce78a15905"
 }
