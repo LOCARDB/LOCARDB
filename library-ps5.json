@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T22:16:25.057Z",
+  "updatedAt": "2026-12-11T23:10:26.128Z",
   "packs": [
     {
       "id": "PPSA02343",
@@ -161,7 +161,7 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.131112059/PPSA10621_T1.0_G01.012.000_HUMAN_074f5f.zip"
       ],
-      "downloads": 0,
+      "downloads": 2,
       "addedAt": "2026-12-08T12:00:00.000Z"
     },
     {
@@ -438,9 +438,101 @@
       "mirrors": [
         "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.193874270/PPSA37142_T1.0_G01.000.000_AI_DhahabStore.zip"
       ],
-      "downloads": 0,
+      "downloads": 4,
       "addedAt": "2026-12-09T12:00:00.000Z"
+    },
+    {
+      "id": "PPSA34056",
+      "titleId": "PPSA34056",
+      "name": "Rayman Legends Retold",
+      "team": "AKUMA SFC",
+      "version": "1.0",
+      "supportedUpdate": "01.000.000",
+      "format": "AFR",
+      "size": 24039851,
+      "sha256": "b507b47d16deca2a2feb7157c860a231b65e5d5e0bbc0fac9473171ceccf579c",
+      "url": "https://github.com/LOCARDB/LOCARDB/releases/download/packs/PPSA34056_T1.0_G01.000.000_AI_AKUMASFC.zip",
+      "api": "https://api.github.com/repos/LOCARDB/LOCARDB/releases/assets/867666693",
+      "icon": "media/icons/mxjlkips-apph.jpg",
+      "screenshots": [
+        "media/shots/mxjlklal-ycbg.jpg",
+        "media/shots/mxjlklax-rj8c.jpg",
+        "media/shots/mxjlklb6-h4pq.jpg",
+        "media/shots/mxjlklbc-rtqn.jpg",
+        "media/shots/mxjlklbh-h3ox.jpg",
+        "media/shots/mxjlklbq-b3ks.jpg",
+        "media/shots/mxjlklc6-tdgm.jpg",
+        "media/shots/mxjlklcn-00az.jpg",
+        "media/shots/mxjlklcs-0s7r.jpg",
+        "media/shots/mxjlkld1-z1qs.jpg",
+        "media/shots/mxjlkld9-deqk.jpg"
+      ],
+      "iconSha256": "e3b10b714277a5596d6f8234f8ee57b6f36080991845544311dd87593938b5d1",
+      "screenshotsSha256": [
+        "4390a0423f0adf4793e7b4ebcbdee577ba553d2187d57bf562920a82ca0f4975",
+        "06dca11da397eb26f6ab99fd37d32a4eb5f6ab4c1ff764a3926bbd7a3ee415f8",
+        "1a69ed371c580ddd0fba48aecdf1587890f0b46643721fee40bf23f7d2f09c0e",
+        "c1ca1f29dfc661d4e1abe869cef115a023788159187cd0ceed7effddf389b3d8",
+        "256361b459ea6034c90b7978a7d7e9256093aeb346f3edd3f315ced67dcf1846",
+        "ceb19b7e366bf6fdfcd989ff52771f28c45284f07f7c75ade355abb5b4a1bb89",
+        "6e9b0beab9b8f9fd9c87e9e0cb0147b3316d7d4cca9b6ecb77cb9aaf694bbc96",
+        "e24c380e873ce23a04a88e3a6034e5d8c0ec00fbd90e6efa02aebb68d8e7a10e",
+        "90ef80285e23c834c57677cef950764c166a61b6efd40be10905024faf6c975c",
+        "3a525a01408149a190be3088636eed934dcd1d4232ef1c573383bf8d69a95a10",
+        "919b8b3b51ddc7c2cd8d530a4733d2cfe70f0c0ed2816610b00a0269c0c58f65"
+      ],
+      "iconMirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.238751927/mxjlkips-apph.jpg"
+      ],
+      "screenshotsMirrors": [
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.70846980/mxjlklal-ycbg.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.7195153/mxjlklax-rj8c.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.27696851/mxjlklb6-h4pq.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.203203058/mxjlklbc-rtqn.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.39204379/mxjlklbh-h3ox.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.216734135/mxjlklbq-b3ks.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.115978430/mxjlklc6-tdgm.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.237290368/mxjlklcn-00az.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.151975938/mxjlklcs-0s7r.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.61154720/mxjlkld1-z1qs.jpg"
+        ],
+        [
+          "https://gitlab.com/api/v4/projects/89740714/packages/generic/media/1.0.152680627/mxjlkld9-deqk.jpg"
+        ]
+      ],
+      "description": "التعريب من (AKUMA SFC)\n\nhttps://t.me/akumasfcA\n",
+      "readme": "",
+      "origin": "community",
+      "translationType": "machine",
+      "genres": [
+        "adventure"
+      ],
+      "parts": [],
+      "mirrors": [
+        "https://gitlab.com/api/v4/projects/89740714/packages/generic/packs/1.0.195110821/PPSA34056_T1.0_G01.000.000_AI_AKUMASFC.zip"
+      ],
+      "downloads": 0,
+      "addedAt": "2026-12-12T12:00:00.000Z"
     }
   ],
-  "sig": "274d70e4b4faa5b06b8bbf4ff89b6f1eec422a8c06ce65237a1050fd2008c2f2b58b63bc025d2ec73fee65a690d28d9e94f4e998802ba0740c1a0e8232e5a60f"
+  "sig": "2d6760d2685d66edd6e0b2aca4f14fb5f43495a272a4e8dc030920ef38503655c5fb1140c7aa2fa31fb3d3a4be2ad2b550f49b0b5746431730296d5474ccba06"
 }
